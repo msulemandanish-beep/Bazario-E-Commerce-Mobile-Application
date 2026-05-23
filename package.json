@@ -1,0 +1,12 @@
+{
+  "name": "bazario-monorepo",
+  "version": "1.0.0",
+  "description": "Bazario Next-Gen Marketplace — Frontend + Backend",
+  "private": true,
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npx expo start",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "seed": "cd backend && npm run seed"
+  }
+}
